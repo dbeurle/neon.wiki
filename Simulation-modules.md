@@ -22,7 +22,7 @@ Often the most computationally expensive portion of the method, the linear solve
 
 ### Direct
 
-Direct solvers are regarded as the 'go to' option for medium sized jobs.  These solvers are typically more robust than their iterative counterparts, but exhibit poor parallel scaling and often have a high memory cost.  There are three sparse direct solvers available for use
+Direct solvers are regarded as the default option for one, two and small three dimensional simulations.  These solvers are typically more robust than their iterative counterparts, but exhibit poor parallel scaling and often have a high memory cost.  There are three sparse direct solvers available for use
 * [`"MUMPS`"](http://mumps.enseeiht.fr/)
 * [`"PaStiX`"](https://gitlab.inria.fr/solverstack/pastix)
 * [`"Direct`"](https://eigen.tuxfamily.org/dox/group__TopicSparseSystems.html) from Eigen
