@@ -6,7 +6,7 @@ Neon is predominately a non-linear finite element code, written as a research to
 
 This code is designed from the ground up to use the latest c++ language features and aims to leverage the ubiquitous multi-core computing architecture.  With the aid of state-of-the-art linear algebra libraries and linear solvers, optimisation is performed automatically by the compiler.  Shared memory parallelisation of the finite element matrix assembly has been implemented to complement the parallel direct and iterative linear solvers.
 
-# General simulation parameters
+# Creating a simulation
 
 To run a finite element simulation, geometry, material, simulation type and boundary condition information are required.
 
