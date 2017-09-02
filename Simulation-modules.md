@@ -5,6 +5,16 @@ Modules must contain information about how to run the simulation:
 * Linear solver options
 * Non-linear solver options (when applicable)
 * Visualisation of approximate solutions
-* Solution strategy (transient or time invariant)
+* Solution strategy (transient (dynamic) or steady state (static))
 * Time information
 
+## Mesh
+
+## Linear solvers
+
+## Non-linear solvers
+
+The non-linear solver used in `neon` is the Newton-Raphson method, where only converged values are used in the computation of the stress results.  This is sometimes known as the _secant_ Newton-Raphson method.  Two parameters are currently required for the solver, namely
+* `"ResidualTolerance"` - The 2-norm of the residual force vector
+* "`DisplacementTolerance"` - The 2-norm of the incremental displacement vector
+Because the 2-norm measure is used, these are unit sensitive and should be adjusted according to the problem.
