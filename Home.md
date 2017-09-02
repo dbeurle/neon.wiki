@@ -13,5 +13,5 @@ To run a finite element simulation, geometry, material, simulation type and boun
 First start by defining
 * A job name
 * The number of CPUs available for compute
-* [material](https://github.com/dbeurle/neon/wiki/Materials)
-* [simulation module](https://github.com/dbeurle/neon/wiki/Simulation-modules).
+* [Create the material section](https://github.com/dbeurle/neon/wiki/Materials)
+* [Create the simulation module(s)](https://github.com/dbeurle/neon/wiki/Simulation-modules).
