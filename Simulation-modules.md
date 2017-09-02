@@ -18,6 +18,28 @@ The mesh section is the work-horse of the finite element method.  All the elemen
 
 ## Linear solvers
 
+Often the most computationally expensive portion of the method, the linear solve routine requires a large number of floating point operations.  For this, two major solvers are used; iterative and direct solvers.
+
+### Direct
+
+Direct solvers are regarded as the 'go to' option for medium sized jobs.  These solvers are typically more robust than their iterative counterparts, but exhibit poor parallel scaling and often have a high memory cost.  There are three sparse direct solvers available for use
+* [`"MUMPS`"](http://mumps.enseeiht.fr/)
+* [`"PaStiX`"](https://gitlab.inria.fr/solverstack/pastix)
+* [`"Direct`"](https://eigen.tuxfamily.org/dox/group__TopicSparseSystems.html) from Eigen
+
+These are accessed by specifying `"Solver"` and the corresponding solver name as listed above.
+
+### Iterative
+
+Iterative solvers _approximate_ the solution of Ax=b to a specified tolerance.  While direct methods provide the solution of the system to machine precision, or very close to, iterative solvers can trade accuracy for computational speed.  For large 3D simulations, iterative solvers are often preferred due to low memory requirements.  For symmetric positive definite (SPD) matrices, the conjugate gradient (CG) method is often applied.  For non-symmetric matrices, the Bi-CG Stabilised (BiCGStab) algorithm is used in place of the vanilla CG method.
+
+In `neon` the available iterative solvers are
+
+* `"Iterative"` selects the CG or BiCG Stab method
+* `"IterativeGPU"` - performs the CG method with a CUDA enabled GPU if available
+
+Both methods are parallelised, with the GPU version showing good speed up for larger problems.
+
 ## Non-linear solvers
 
 The non-linear solver used in `neon` is the Newton-Raphson method, where only converged values are used in the computation of the stress results.  This is sometimes known as the _secant_ Newton-Raphson method.  Two parameters are currently required for the solver, namely
