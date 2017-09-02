@@ -10,4 +10,8 @@ This code is designed from the ground up to use the latest c++ language features
 
 To run a finite element simulation, geometry, material, simulation type and boundary condition information are required.
 
-First start by defining a [simulation module](https://github.com/dbeurle/neon/wiki/Simulation-modules).
+First start by defining
+* A job name
+* The number of CPUs available for compute
+* [material](https://github.com/dbeurle/neon/wiki/Materials)
+* [simulation module](https://github.com/dbeurle/neon/wiki/Simulation-modules).
