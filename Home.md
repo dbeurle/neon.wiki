@@ -9,3 +9,5 @@ This code is designed from the ground up to use the latest c++ language features
 # General simulation parameters
 
 To run a finite element simulation, geometry, material, simulation type and boundary condition information are required.
+
+First start by defining a simulation module.
