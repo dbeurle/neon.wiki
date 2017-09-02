@@ -1,4 +1,4 @@
-A simulation module is everything required for one particular simulation.  Modules can inherit from a previous module and can utilise different simulation procedures.  For example, a structure is placed under mechanical loading and then the natural frequencies of the system are extracted.
+A simulation module is everything required for one particular simulation.  Modules can inherit from a previous module and can utilise different simulation procedures.  For example, a structure is heated to a steady-state conditions and then a coupled thermo-mechanical simulation module is run to determine thermal stresses.
 
 Modules must contain information about how to run the simulation:
 * Mesh (geometrical discretisation)
