@@ -38,6 +38,11 @@ In `neon` the available iterative solvers are chosen based on the matrix propert
 * `"Iterative"` selects the CG or Bi-CG Stabilised method
 * `"IterativeGPU"` - performs the CG method with a CUDA enabled GPU if available
 
+These require the following parameters to be specified
+
+* `"Tolerance"` 2-norm of (A*x - b)
+* `"MaxIterations"` The maximum number of iterations before aborting solve routine
+
 Both methods are parallelised, with the GPU version showing good speed up for larger problems.
 
 ## Non-linear solvers
