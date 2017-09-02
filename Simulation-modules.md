@@ -33,9 +33,9 @@ These are accessed by specifying `"Solver"` and the corresponding solver name as
 
 Iterative solvers _approximate_ the solution of Ax=b to a specified tolerance.  While direct methods provide the solution of the system to machine precision, or very close to, iterative solvers can trade accuracy for computational speed.  For large 3D simulations, iterative solvers are often preferred due to low memory requirements.  For symmetric positive definite (SPD) matrices, the conjugate gradient (CG) method is often applied.  For non-symmetric matrices, the Bi-CG Stabilised (BiCGStab) algorithm is used in place of the vanilla CG method.
 
-In `neon` the available iterative solvers are
+In `neon` the available iterative solvers are chosen based on the matrix properties and are specified with
 
-* `"Iterative"` selects the CG or BiCG Stab method
+* `"Iterative"` selects the CG or Bi-CG Stabilised method
 * `"IterativeGPU"` - performs the CG method with a CUDA enabled GPU if available
 
 Both methods are parallelised, with the GPU version showing good speed up for larger problems.
