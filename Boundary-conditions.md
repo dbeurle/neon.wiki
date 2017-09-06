@@ -26,5 +26,5 @@ Each boundary condition is tied to a mesh in the input mesh file.  These mesh fi
 
 For realistic applications, time varying boundary conditions are often a necessity.  Each boundary condition _must_ specify a time and the corresponding prescribed load on the boundary.  For example, a static solution must still specify two times; zero and unity, with the corresponding initial and final load.
 
-In order to compare computational results to experimental data, the times entered for the boundary conditions will always be selected by the automatic time step algorithm, even if these are non-optimal.  Time values should appear monotonically (always increasing) and the time is defined as the *step* time, not the entire simulation time.
+In order to compare computational results to experimental data, the times entered for the boundary conditions will always be selected by the automatic time step algorithm, even if these are non-optimal.  Time values should appear monotonically (always increasing) and the time is defined as the **step** time, not the entire simulation time.
 
