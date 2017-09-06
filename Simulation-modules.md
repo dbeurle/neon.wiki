@@ -61,4 +61,4 @@ During a static simulation, the time doesn't hold any meaning except to specify 
 
 Each period must specify a set of increments allowed for the adaptive time step algorithm:
 
-* `"Increments"` which allows specification of the `"Initial"`, `"Minimum"` and Maximum"` increment sizes
+* `"Increments"` which allows specification of the `"Initial"`, `"Minimum"` and `"Maximum"` increment sizes
