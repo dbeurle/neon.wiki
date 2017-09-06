@@ -62,3 +62,7 @@ During a static simulation, the time doesn't hold any meaning except to specify 
 Each period must specify a set of increments allowed for the adaptive time step algorithm:
 
 * `"Increments"` which allows specification of the `"Initial"`, `"Minimum"` and `"Maximum"` increment sizes
+
+# Multiple simulation modules
+
+More complex simulations involve chaining modules together, using the results from the previous simulation.  This is handled through the `"Inherits"` field.  This field expects the name of the previous module as a key.  If this module isn't found, then an error is reported.
