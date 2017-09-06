@@ -52,3 +52,13 @@ The non-linear solver used in `neon` is the Newton-Raphson method, where only co
 * "`DisplacementTolerance"` - The 2-norm of the incremental displacement vector
 
 Since the 2-norm measure is used, these are tolerances are unit sensitive and should be adjusted according to the problem and the solver tolerances required.  If these are set too tight, additional linear solves are performed, and if too loose inaccurate results are likely to occur.
+
+## Time
+
+During a static simulation, the time doesn't hold any meaning except to specify a load parameterisation.  This field can be defined by 
+
+* `"Period"` with the total time in the module
+
+Each period must specify a set of increments allowed for the adaptive time step algorithm:
+
+* `"Increments"` which allows specification of the `"Initial"`, `"Minimum"` and Maximum"` increment sizes
