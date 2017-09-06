@@ -6,7 +6,7 @@ Modules must contain information about how to run the simulation:
 * [Non-linear solver options](https://github.com/dbeurle/neon/wiki/Simulation-modules#non-linear-solvers)(when applicable)
 * Visualisation of approximate solutions
 * Solution strategy (transient (dynamic) or steady state (static))
-* Time information
+* [Time](https://github.com/dbeurle/neon/wiki/Simulation-modules#time) information
 
 ## Mesh
 
