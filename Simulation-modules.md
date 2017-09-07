@@ -11,7 +11,7 @@ Modules must contain information about how to run the simulation:
 ## Mesh
 
 The mesh section is the work-horse of the finite element method.  All the element matrices are computed on the local level and assembled into a system of linear equations.  Each mesh can contain
-* Multiple boundary conditions
+* Multiple [boundary conditions](https://github.com/dbeurle/neon/wiki/Boundary-conditions)
 * A constitutive model
 * [A material](https://github.com/dbeurle/neon/wiki/Materials)
 
