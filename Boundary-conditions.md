@@ -33,7 +33,7 @@ For realistic applications, time varying boundary conditions are often a necessi
         "z" : [0.0, 1.0e-5]
     }
 
-Here, the direction (or internally - the _degree of freedom_) is specified using the strings `"x"`, `"y"` or `"z"`.
+Here, the direction (or internally - the _degree of freedom_) is specified using the strings `"x"`, `"y"` or `"z"`.  In the future, these could represent a basis other than a Cartesian one.
 
 In order to compare computational results to experimental data, the times entered for the boundary conditions will always be selected by the automatic time step algorithm, even if these are non-optimal.  Time values should appear monotonically (always increasing) and the time is defined as the **step** time, not the entire simulation time.  For times between the specified times, the load will be linearly interpolated.  The `"Time"` field in the simulation module must be as large as the largest time in each boundary condition.
 
