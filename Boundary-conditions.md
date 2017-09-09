@@ -30,7 +30,9 @@ For realistic applications, time varying boundary conditions are often a necessi
     "Type" : "Displacement",
     "Values" : {
         "Time" : [0.0, 1.0],
-        "z" : [0.0, 1.0e-5]
+        "Values" : {
+            "z" : [0.0, 1.0e-5]
+        }
     }
 
 Here, the direction (or internally - the _degree of freedom_) is specified using the strings `"x"`, `"y"` or `"z"`.  In the future, these could represent a basis other than a Cartesian one.
